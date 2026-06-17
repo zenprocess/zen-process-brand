@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zen Process</title>
+<meta name="description" content="Zen Process is a privately held parent company that builds, owns, and holds software ventures for the long term — organized as a holding company, not a single product.">
+<meta name="color-scheme" content="light">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://zenprocess.github.io/">
+
+<!-- Open Graph / sharing -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Zen Process">
+<meta property="og:title" content="Zen Process">
+<meta property="og:description" content="A holding company for software ventures. Built to be owned, not flipped.">
+<meta property="og:url" content="https://zenprocess.github.io/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Zen Process">
+<meta name="twitter:description" content="A holding company for software ventures. Built to be owned, not flipped.">
+
+<!-- Enso favicon: a single quiet ring -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%231a1a17' stroke-width='2.4' stroke-linecap='round' stroke-dasharray='62 7' transform='rotate(120 16 16)'/%3E%3C/svg%3E">
+
+<style>
+  :root{
+    --paper:#fbfaf7;
+    --ink:#1a1a17;
+    --ink-soft:#55524b;
+    --rule:#dcd8cf;
+    --accent:#6b1f1f;            /* oxblood, used sparingly */
+    --measure:42rem;
+    --space:clamp(3.5rem,2.4rem+4vw,6.5rem);
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font:400 1.0625rem/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-feature-settings:"kern" 1,"liga" 1;
+    -webkit-font-smoothing:antialiased;
+    text-rendering:optimizeLegibility;
+  }
+  .wrap{
+    max-width:var(--measure);
+    margin-inline:auto;
+    padding:clamp(2.5rem,1.5rem+5vw,5.5rem) 1.5rem clamp(3rem,2rem+4vw,6rem);
+  }
+
+  /* Serif for institutional voice */
+  .serif{font-family:Georgia,"Times New Roman","Iowan Old Style",serif}
+
+  /* ---- Masthead ---- */
+  header.mast{margin-bottom:var(--space)}
+  .wordmark{
+    font-family:Georgia,"Times New Roman",serif;
+    font-weight:400;
+    font-size:clamp(2.4rem,1.6rem+3.4vw,3.6rem);
+    letter-spacing:-0.012em;
+    line-height:1.05;
+    margin:0;
+  }
+  .lede{
+    margin:1.4rem 0 0;
+    font-size:clamp(1.15rem,1.05rem+0.5vw,1.4rem);
+    line-height:1.5;
+    color:var(--ink);
+    max-width:34rem;
+  }
+  .estd{
+    margin-top:1.6rem;
+    font-size:0.8rem;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+
+  /* ---- Sections ---- */
+  section{
+    padding-top:var(--space);
+    border-top:1px solid var(--rule);
+    margin-top:var(--space);
+  }
+  header.mast + section{border-top:0;margin-top:0;padding-top:0}
+  h2{
+    font-size:0.78rem;
+    font-weight:600;
+    letter-spacing:0.16em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin:0 0 1.6rem;
+  }
+  p{margin:0 0 1.1rem;max-width:var(--measure)}
+  p:last-child{margin-bottom:0}
+  a{color:var(--accent);text-underline-offset:2px;text-decoration-thickness:0.5px}
+  a:hover{text-decoration-thickness:1.25px}
+
+  /* ---- Portfolio / infra lists ---- */
+  .ledger{display:grid;gap:0}
+  .row{
+    display:grid;
+    grid-template-columns:11rem 1fr;
+    gap:0.4rem 1.5rem;
+    padding:1.05rem 0;
+    border-bottom:1px solid var(--rule);
+    align-items:baseline;
+  }
+  .row:first-child{border-top:1px solid var(--rule)}
+  .row .name{
+    font-family:Georgia,"Times New Roman",serif;
+    font-size:1.18rem;
+    letter-spacing:-0.005em;
+  }
+  .row .name small{
+    display:block;
+    font-family:inherit;
+    font-size:0.72rem;
+    letter-spacing:0.12em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+    margin-top:0.25rem;
+  }
+  .row .desc{color:var(--ink-soft);font-size:0.98rem;line-height:1.55}
+  @media (max-width:34rem){
+    .row{grid-template-columns:1fr;gap:0.35rem}
+  }
+
+  /* ---- Principles ---- */
+  ol.principles{margin:0;padding:0;list-style:none;counter-reset:p}
+  ol.principles li{
+    counter-increment:p;
+    padding:0 0 1.5rem;
+    margin:0 0 1.5rem;
+    border-bottom:1px solid var(--rule);
+    display:grid;
+    grid-template-columns:2.4rem 1fr;
+    gap:1.2rem;
+  }
+  ol.principles li:last-child{border-bottom:0;padding-bottom:0;margin-bottom:0}
+  ol.principles li::before{
+    content:counter(p,decimal-leading-zero);
+    font-family:Georgia,serif;
+    font-size:0.95rem;
+    color:var(--accent);
+    padding-top:0.1rem;
+  }
+  ol.principles b{font-weight:600}
+  ol.principles .body{color:var(--ink-soft)}
+  ol.principles .body b{color:var(--ink)}
+
+  /* ---- Footer ---- */
+  footer{
+    margin-top:var(--space);
+    padding-top:2rem;
+    border-top:1px solid var(--rule);
+    font-size:0.85rem;
+    color:var(--ink-soft);
+    line-height:1.7;
+  }
+  footer .entity{color:var(--ink)}
+
+  @media print{
+    :root{--paper:#fff}
+    a{color:var(--ink);text-decoration:none}
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header class="mast">
+    <h1 class="wordmark">Zen&nbsp;Process</h1>
+    <p class="lede serif">A privately held parent company that builds, owns, and holds software ventures for the long term.</p>
+    <p class="estd">Holding&nbsp;Company &nbsp;·&nbsp; Romania &nbsp;·&nbsp; Est.&nbsp;2026</p>
+  </header>
+
+  <section aria-labelledby="about-h">
+    <h2 id="about-h">The Company</h2>
+    <p>Zen Process is organized as a holding company. It does not sell a single product or chase a single market. It allocates capital, holds ownership, and supplies shared infrastructure to a portfolio of independent software ventures — each run by its own team, toward its own market, on its own clock.</p>
+    <p>The premise is unfashionable and deliberate: <span class="serif">durable ownership compounds; attention does not.</span> We would rather build a small number of ventures worth holding for a decade than a large number worth flipping in a quarter. What is built for one venture — tooling, knowledge, operating discipline — is reused by the rest, so the advantage accrues across the portfolio rather than inside any one product.</p>
+  </section>
+
+  <section aria-labelledby="port-h">
+    <h2 id="port-h">Operating Ventures</h2>
+    <div class="ledger">
+      <div class="row">
+        <div class="name serif">Zen Labs <small>Venture development</small></div>
+        <div class="desc">The studio where new products are designed, built, and tested before they stand on their own.</div>
+      </div>
+      <div class="row">
+        <div class="name serif">my-qr <small>Product venture</small></div>
+        <div class="desc">An operating product business held by the parent.</div>
+      </div>
+    </div>
+    <p style="margin-top:1.4rem;font-size:0.92rem;color:var(--ink-soft)">The portfolio is held to grow over time. New ventures are added by construction inside Zen Labs, not by acquisition for its own sake.</p>
+  </section>
+
+  <section aria-labelledby="infra-h">
+    <h2 id="infra-h">Shared Infrastructure</h2>
+    <p>Every venture draws on a common platform the parent maintains. It is the quiet reason a small group can run several ventures at once, and the reason each new venture starts further along than the last.</p>
+    <div class="ledger">
+      <div class="row">
+        <div class="name serif">cal</div>
+        <div class="desc">Engineering orchestration and discipline — how work is decomposed, dispatched, and verified.</div>
+      </div>
+      <div class="row">
+        <div class="name serif">Paperclip</div>
+        <div class="desc">The control plane — where ventures, tasks, and the agents that run them are coordinated.</div>
+      </div>
+      <div class="row">
+        <div class="name serif">godkb</div>
+        <div class="desc">The shared knowledge base — institutional memory that every venture can query.</div>
+      </div>
+      <div class="row">
+        <div class="name serif">omnigent</div>
+        <div class="desc">The agent runtime that puts the platform to work across the group.</div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="prin-h">
+    <h2 id="prin-h">Operating Principles</h2>
+    <ol class="principles">
+      <li><span class="body"><b>Own for the long term.</b> We are builders and holders, not flippers. Ventures are kept to compound, not exited on a schedule.</span></li>
+      <li><span class="body"><b>Decentralize operations.</b> Each venture runs itself. The parent allocates capital and supplies infrastructure; it does not micromanage the work.</span></li>
+      <li><span class="body"><b>Let infrastructure compound.</b> Tools, knowledge, and process built once are reused everywhere. The edge accrues across the portfolio.</span></li>
+      <li><span class="body"><b>Build, don't buy attention.</b> We prefer durable products and quiet compounding to marketing spend — Berkshire, not GEICO.</span></li>
+      <li><span class="body"><b>Account honestly.</b> Plain reporting, no hype. We would rather be understood than admired.</span></li>
+    </ol>
+  </section>
+
+  <footer aria-labelledby="contact-h">
+    <h2 id="contact-h" style="margin-bottom:1.1rem">Entity &amp; Contact</h2>
+    <p class="entity"><strong>Zen Process S.R.L.</strong> — a Romanian limited company, wholly owned by its founder, Valentin&nbsp;Vlădescu. Parent holding for the group's operating ventures.</p>
+    <p>Correspondence &amp; venture inquiries: <a href="https://github.com/zenprocess">github.com/zenprocess</a></p>
+    <p style="margin-top:1.4rem;font-size:0.78rem;letter-spacing:0.04em">© 2026 Zen Process S.R.L. · Romania · All rights reserved.</p>
+  </footer>
+
+</main>
+</body>
+</html>
